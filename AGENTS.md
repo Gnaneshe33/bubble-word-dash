@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Game rules (levels, matching, rating, WPM) live in src/lib/game.ts with tests in src/test/game.test.ts; UI never re-implements them.
+- Level progress and best score are stored in browser localStorage for now; sign-in (Lovable Cloud auth) is required from level 3 via the gate in src/routes/play.tsx.
